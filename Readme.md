@@ -7,4 +7,5 @@
 
 Punto 3 cambiar algo desde la web y modificar los cambios con git pull en visual code
 
-Esta línea la he escrito desde la web de GitHub.( se escribe esta linea para que Jako, vea que los cambios estan incluidos segun muestra la actividad
+Esta línea la he escrito desde la web de GitHub.( se escribe esta linea para que Jako, vea que los cambios estan incluidos segun muestra la actividad.
+
